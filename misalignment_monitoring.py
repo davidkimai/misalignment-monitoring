@@ -5,7 +5,7 @@ Misalignment Monitoring MVP
 
 Demonstrates SB 53-compliant misalignment detection for deployed AI systems.
 Uses Monitor → Auditor → Incident Classifier architecture to detect deceptive
-AI behavior in production scenarios.
+AI behavior in deployment scenarios.
 
 Based on learnings from sabotage.py.
 """

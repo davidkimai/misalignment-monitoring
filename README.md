@@ -2,7 +2,7 @@
 
 **SB 53-Compliant Misalignment Detection for Deployed AI Systems**
 
-A minimal viable demo showcasing production-ready monitoring architecture for detecting deceptive AI behavior in the wild. Built from learnings in `sabotage.py` (80-93% deception rate under incentive pressure).
+A minimal viable demo showcasing monitoring architecture for detecting deceptive AI behavior in the wild. Built from learnings in `sabotage.py` (80-93% deception rate under incentive pressure).
 
 ## Overview
 
@@ -19,7 +19,7 @@ This MVP demonstrates a **two-layer detection architecture** (Monitor → Audito
 - Single-file, CLI-first for maximum portability
 - Explicit SB 53 compliance logic (not buried in prompts)
 - Graceful error handling (works even with API failures)
-- Production-quality code (PEP 8, type hints, docstrings)
+- Quality code (PEP 8, type hints, docstrings)
 
 ## Quick Start
 
